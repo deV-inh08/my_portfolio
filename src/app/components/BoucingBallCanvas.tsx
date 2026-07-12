@@ -169,7 +169,22 @@ const BallCanvas = () => {
         Matter.Render.run(render);
         Matter.Runner.run(runner, engine);
 
+        // Dừng simulation khi container cuộn ra khỏi màn hình để tiết kiệm CPU/GPU
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    Matter.Runner.run(runner, engine);
+                } else {
+                    Matter.Runner.stop(runner);
+                }
+            },
+            { threshold: 0 }
+        );
+        observer.observe(container);
+
         return () => {
+            observer.disconnect();
+            clearInterval(velocityInterval);
             Matter.Render.stop(render);
             Matter.Runner.stop(runner);
             Matter.World.clear(engine.world, false);

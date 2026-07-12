@@ -3,7 +3,6 @@ import React, { useRef } from "react";
 import FutureButtonDemo, { Button } from "@/app/components/nurui/button";
 import { Github, Linkedin, Mail, MoveDown } from "lucide-react";
 import { Terminal, TypingAnimation, AnimatedSpan } from "@/app/components/nurui/terminal";
-import GradientText from "@/app/components/nurui/gradient-text";
 
 
 
@@ -50,13 +49,7 @@ const GradientHero = () => {
                     </div>
                     <h1 className="text-5xl md:text-6xl font-bold tracking-tight">
                         <span className="block">Hi, Im</span>
-                        <span className=" bg-clip-text text-transparent bg-gradient-to-r from-yellow-400 via-amber-500 to-orange-500 animate-text-shimmer bg-[length:200%_100%]">
-                            <GradientText
-                                animationSpeed={3}
-                                className="font-sans">
-                                Tran Duong Vinh
-                            </GradientText>
-                        </span>
+                        <span className="block text-yellow-400 font-sans">Tran Duong Vinh</span>
                     </h1>
                     <p className="text-xl text-zinc-400 max-w-[600px]">
                         A guy from the Mekong Delta who loves exploring technology and software. Always curious about building systems.

@@ -1,12 +1,23 @@
-import React from "react";
-import SplashCursor from "@/app/components/nurui/splash-cursor";
+"use client";
+import React, { useEffect, useState } from "react";
+import dynamic from "next/dynamic";
+
+const SplashCursor = dynamic(() => import("@/app/components/nurui/splash-cursor"), {
+    ssr: false,
+});
 
 const SplashCursorDemo = () => {
-    return (
-        <>
-            <SplashCursor />
-        </>
-    );
+    const [enabled, setEnabled] = useState(false);
+
+    useEffect(() => {
+        const hasFinePointer = window.matchMedia("(pointer: fine)").matches;
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        setEnabled(hasFinePointer && !prefersReducedMotion);
+    }, []);
+
+    if (!enabled) return null;
+
+    return <SplashCursor />;
 };
 
 export default SplashCursorDemo;

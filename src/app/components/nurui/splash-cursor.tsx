@@ -1015,16 +1015,29 @@ export default function SplashCursor({
 
     let lastUpdateTime = Date.now();
     let colorUpdateTimer = 0.0;
+    let frameLoopStarted = false;
 
     function updateFrame() {
+      frameLoopStarted = true;
       const dt = calcDeltaTime();
       if (resizeCanvas()) initFramebuffers();
       updateColors(dt);
       applyInputs();
       step(dt);
       render(null);
-      requestAnimationFrame(updateFrame);
+      // Pause the render loop while the tab is hidden to save CPU/GPU.
+      if (!document.hidden) {
+        requestAnimationFrame(updateFrame);
+      }
     }
+
+    function handleVisibilityChange() {
+      if (!document.hidden && frameLoopStarted) {
+        lastUpdateTime = Date.now();
+        requestAnimationFrame(updateFrame);
+      }
+    }
+    document.addEventListener("visibilitychange", handleVisibilityChange);
 
     function calcDeltaTime() {
       const now = Date.now();
@@ -1532,6 +1545,10 @@ export default function SplashCursor({
       }
     });
     // ------------------------------------------------------------
+
+    return () => {
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+    };
   }, [
     SIM_RESOLUTION,
     DYE_RESOLUTION,

@@ -37,7 +37,7 @@ interface TypingAnimationProps extends MotionProps {
 export const TypingAnimation = ({
   children,
   className,
-  duration = 60,
+  duration = 1,
   delay = 0,
   as: Component = "span",
   ...props
@@ -67,7 +67,7 @@ export const TypingAnimation = ({
     let i = 0;
     const typingEffect = setInterval(() => {
       if (i < children.length) {
-        setDisplayedText(children.substring(0, i + 1));
+        setDisplayedText(children.substring(0, i + 2));
         i++;
       } else {
         clearInterval(typingEffect);
