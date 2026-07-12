@@ -19,7 +19,7 @@ export const MyStack = () => {
     }, [])
 
     return (
-        <section className='relative  overflow-hidden p-6 bg-black text-white'>
+        <section className='relative p-6 bg-black text-white'>
             <div className='container relative z-10 grid grid-cols-1 gap-12 items-center max-w-6xl mx-auto py-10'>
                 <div className='w-full flex justify-center'>
                     <h2 className='max-w-2xl text-center text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold pt-1 md:pt-2 pb-2 xl:pb-4'>
@@ -27,7 +27,7 @@ export const MyStack = () => {
                         <span className='block'>Built for What You Need</span>
                     </h2>
                 </div>
-                <div className='w-full relative border-3 border-yellow-600 md:h-[500px] '>
+                <div className='w-full relative overflow-hidden rounded-2xl border-3 border-yellow-500 shadow-[0_0_15px_2px_rgba(234,179,8,0.45),0_0_40px_8px_rgba(234,179,8,0.2)] md:h-[500px] '>
                     <div className='md:hidden grid gap-10  grid-cols-3 items-center justify-items-center py-10 '>
                         <img src="https://skillicons.dev/icons?i=next" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
                         <img src="https://skillicons.dev/icons?i=typescript" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />

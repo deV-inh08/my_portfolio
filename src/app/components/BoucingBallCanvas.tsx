@@ -58,9 +58,10 @@ const BallCanvas = () => {
         ];
         Matter.World.add(engine.world, walls);
 
+        const radius = 32;
+
         // Ball icon
         const createBall = (texture: string) => {
-            const radius = 32;
             return Matter.Bodies.circle(
                 Math.random() * (width - radius * 2) + radius,
                 Math.random() * (height - radius * 2) + radius,
@@ -159,6 +160,46 @@ const BallCanvas = () => {
                     });
                 }
             });
+        });
+
+        // Vẽ nền tối phía sau icon + viền vàng mỏng đè lên trên, sau khi sprite đã render
+        // (Matter xoá canvas về trong suốt ngay sau 'beforeRender' nên phải vẽ ở 'afterRender')
+        Matter.Events.on(render, 'afterRender', () => {
+            const context = render.context;
+
+            // Nền tối phía sau icon (đẩy ra sau icon bằng destination-over)
+            context.save();
+            context.globalCompositeOperation = 'destination-over';
+            balls.forEach((ball) => {
+                context.beginPath();
+                context.arc(ball.position.x, ball.position.y, radius, 0, Math.PI * 2);
+                context.fillStyle = 'rgba(9, 9, 11, 0.85)';
+                context.fill();
+            });
+            context.restore();
+
+            // Viền trắng mỏng, có độ bóng (gradient sáng-tối) + phát sáng nhẹ, vẽ đè lên trên cùng
+            context.save();
+            balls.forEach((ball) => {
+                const gradient = context.createLinearGradient(
+                    ball.position.x,
+                    ball.position.y - radius,
+                    ball.position.x,
+                    ball.position.y + radius
+                );
+                gradient.addColorStop(0, 'rgba(255, 255, 255, 1)');
+                gradient.addColorStop(0.5, 'rgba(255, 255, 255, 0.5)');
+                gradient.addColorStop(1, 'rgba(255, 255, 255, 0.85)');
+
+                context.beginPath();
+                context.arc(ball.position.x, ball.position.y, radius, 0, Math.PI * 2);
+                context.shadowColor = 'rgba(255, 255, 255, 0.85)';
+                context.shadowBlur = 8;
+                context.strokeStyle = gradient;
+                context.lineWidth = 2;
+                context.stroke();
+            });
+            context.restore();
         });
 
         // Cải thiện timing cho render và physics

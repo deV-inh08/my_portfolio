@@ -34,8 +34,15 @@ const Experience = () => {
 
                 <div className="space-y-4 divide-y divide-zinc-800" style={{ borderColor: '#3f3f46' }}>
                     {experiences.map((item, idx) => (
-                        <div key={idx} className="group relative rounded-[2rem] border border-zinc-700 bg-zinc-900/70 p-8 transition-colors hover:bg-[rgba(217,166,46,0.04)]">
-                            <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+                        <div key={idx} className="group relative overflow-hidden rounded-[2rem] border border-zinc-700 bg-black p-8 transition-colors duration-300">
+                            <div
+                                className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                                style={{
+                                    background:
+                                        'radial-gradient(circle at 85% 15%, rgba(234,179,8,0.18), transparent 60%)',
+                                }}
+                            />
+                            <div className="relative z-10 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
                                 <div className="flex-1 min-w-0">
                                     <div className="text-xs uppercase tracking-[0.3em] text-zinc-400 mb-3">{item.period}</div>
                                     <h3 className="text-2xl font-semibold text-white">{item.role}</h3>
