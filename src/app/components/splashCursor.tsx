@@ -17,7 +17,7 @@ const SplashCursorDemo = () => {
 
     if (!enabled) return null;
 
-    return <SplashCursor />;
+    return <SplashCursor SIM_RESOLUTION={96} DYE_RESOLUTION={720} />;
 };
 
 export default SplashCursorDemo;

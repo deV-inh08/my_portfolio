@@ -1,65 +1,91 @@
 import React from 'react'
+import Image from 'next/image'
+import { CardBody, CardContainer, CardItem } from '@/app/components/3d-card'
 
 const MyProject = () => {
     const objectData = [
         {
-            tags: ['React', 'Node', 'Mongo', 'GCP'],
+            tags: ['React', 'Node', 'Mongo'],
             title: 'Ecommerce',
-            description: 'Build an eCommerce system using React, TypeScript, and Node.js. Deploy with GCP Platform',
-            metricLabel: 'Users',
-            metricValue: '1.2k',
-            github: 'https://github.com/deV-inh08/Ecommerce_CC'
+            description: 'Build an eCommerce system using React, TypeScript, and Node.js.',
+
+            github: 'https://github.com/deV-inh08/Ecommerce_CC',
+            image: '/og/ecommerce.png'
         },
         {
-            tags: ['Next', 'Fastify', 'AWS', 'Prisma'],
+            tags: ['ASP .NET', 'Next', 'Azure', 'SQL Server'],
             title: 'Manage Restaurant',
-            description: 'Develop a restaurant management system with ordering and reservation features using Next.js and Fastify.',
-            metricLabel: 'Orders',
-            metricValue: '320',
-            github: 'https://github.com/deV-inh08/Restaurant-client'
+            description: 'Develop a restaurant management system with ordering and reservation features using .NET and Next.js .',
+
+            github: 'https://github.com/deV-inh08/Restaurant-client',
+            image: '/og/restaurant.png'
         },
         {
             tags: ['Next', 'Tailwind', 'NurUI'],
             title: 'My Portfolio',
             description: 'A personal portfolio showcasing my full-stack projects, built with Next.js and styled using NurUI for a clean, responsive design.',
-            metricLabel: 'Visits',
-            metricValue: '4.5k',
-            github: 'https://github.com/deV-inh08/my_portfolio'
+
+            github: 'https://github.com/deV-inh08/my_portfolio',
+            image: '/og/portfolio.png'
         }
     ]
 
     return (
         <section id="myproject" className="relative overflow-hidden p-6 py-16 bg-black text-white">
             <div className="container max-w-6xl mx-auto">
-                <div className="mb-10 max-w-2xl">
+                <div className="mb-8 max-w-2xl">
                     <span className="inline-flex rounded-full border border-yellow-500/40 bg-[rgba(217,166,46,0.08)] px-3 py-1 text-xs font-semibold uppercase tracking-[0.35em] text-yellow-400">
-                        Selected Projects
+                        My Projects
                     </span>
                     <h2 className="mt-5 text-3xl md:text-4xl font-bold tracking-tight">
-                        Projects with clear outcomes and measurable impact.
+                        Personal projects driving my daily growth as a software engineer.
                     </h2>
                 </div>
 
-                <div className="space-y-4 divide-y divide-zinc-800" style={{ borderColor: '#3f3f46' }}>
+                <div className="grid grid-cols-1 gap-y-2 md:grid-cols-3 md:gap-6">
                     {objectData.map((item, index) => (
-                        <a key={index} href={item.github} target="_blank" rel="noreferrer" className="group block py-8 transition-colors hover:bg-[rgba(217,166,46,0.04)]">
-                            <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-                                <div className="flex-1 min-w-0">
-                                    <div className="text-xs text-zinc-400 mb-3">P.{String(index + 1).padStart(2, '0')}</div>
-                                    <h4 className="text-2xl font-semibold text-white">{item.title}</h4>
-                                    <p className="text-sm text-zinc-400 mt-3 max-w-2xl">{item.description}</p>
-                                    <div className="mt-4 flex flex-wrap gap-2">
-                                        {item.tags.map((t, i) => (
-                                            <span key={i} className="text-xs px-3 py-1 rounded-full border border-yellow-500/40 text-zinc-400">{t}</span>
-                                        ))}
-                                    </div>
+                        <CardContainer key={index} className="inter-var w-full h-full" containerClassName="h-full py-0">
+                            <CardBody className="relative group/card flex h-full w-full flex-col rounded-xl border border-zinc-800 bg-zinc-950 p-6 hover:shadow-2xl hover:shadow-yellow-500/[0.06]">
+                                <CardItem translateZ="100" className="w-full">
+                                    <Image
+                                        src={item.image}
+                                        height={400}
+                                        width={640}
+                                        className="aspect-video w-full rounded-xl border border-zinc-800 object-cover group-hover/card:shadow-xl"
+                                        alt={item.title}
+                                    />
+                                </CardItem>
+
+                                <CardItem translateZ="50" as="h4" className="text-xl font-semibold text-white mt-3">
+                                    {item.title}
+                                </CardItem>
+                                <CardItem as="p" translateZ="60" className="text-sm text-zinc-400 mt-3">
+                                    {item.description}
+                                </CardItem>
+                                <CardItem translateZ="40" className="mt-4 flex flex-wrap gap-2 w-full">
+                                    {item.tags.map((t, i) => (
+                                        <span key={i} className="text-xs px-3 py-1 rounded-full border border-yellow-500/40 text-zinc-400">{t}</span>
+                                    ))}
+                                </CardItem>
+                                <div className="flex justify-between items-center mt-auto pt-6">
+
+                                    <CardItem
+                                        translateZ={20}
+                                        as="a"
+                                        href={item.github}
+                                        target="_blank"
+                                        rel="noreferrer"
+                                        className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white text-black text-xs font-bold"
+                                    >
+                                        <span className="relative flex h-2 w-2">
+                                            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-red-500 opacity-75" />
+                                            <span className="relative inline-flex h-2 w-2 rounded-full bg-red-500" />
+                                        </span>
+                                        Live demo
+                                    </CardItem>
                                 </div>
-                                <div className="shrink-0 text-right md:text-left">
-                                    <div className="text-xs uppercase tracking-[0.24em] text-zinc-400">{item.metricLabel}</div>
-                                    <div className="text-3xl font-bold text-white">{item.metricValue}</div>
-                                </div>
-                            </div>
-                        </a>
+                            </CardBody>
+                        </CardContainer>
                     ))}
                 </div>
             </div>

@@ -18,7 +18,7 @@ export const AnimatedSpan = ({
   <motion.div
     initial={{ opacity: 0, y: -5 }}
     animate={{ opacity: 1, y: 0 }}
-    transition={{ duration: 0.4, delay: 0.3 }}
+    transition={{ duration: 0.9, delay: 0.5 }}
     className={cn("grid text-sm font-normal tracking-tight", className)}
     {...props}
   >
@@ -37,8 +37,8 @@ interface TypingAnimationProps extends MotionProps {
 export const TypingAnimation = ({
   children,
   className,
-  duration = 0.3,
-  delay = 0.3,
+  duration = 0.7,
+  delay = 0.2,
   as: Component = "span",
   ...props
 }: TypingAnimationProps) => {

@@ -1,29 +1,36 @@
 'use client'
-import React from 'react'
-import { useGSAP } from '@gsap/react';
-import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { ScrollSmoother } from 'gsap/ScrollSmoother'
-import gsap from 'gsap';
-
-gsap.registerPlugin(ScrollSmoother, ScrollTrigger, useGSAP)
+import React, { useEffect } from 'react'
 
 const SmoothScrollProvider = ({ children }: { children: React.ReactNode }) => {
-    useGSAP(() => {
-        const mm = gsap.matchMedia()
+    useEffect(() => {
+        // Chỉ dùng ScrollSmoother trên desktop, nên trì hoãn tải gsap khỏi bundle chính
+        // để mobile không phải tải thư viện không dùng tới.
+        if (!window.matchMedia('(min-width: 768px)').matches) return;
 
-        mm.add('(min-width: 768px)', () => {
+        let cleanup: (() => void) | undefined;
+        let cancelled = false;
+
+        Promise.all([
+            import('gsap'),
+            import('gsap/ScrollTrigger'),
+            import('gsap/ScrollSmoother'),
+        ]).then(([{ default: gsap }, { ScrollTrigger }, { ScrollSmoother }]) => {
+            if (cancelled) return;
+            gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
             const smoother = ScrollSmoother.create({
                 wrapper: '#smooth-wrapper',
                 content: '#smooth-content',
                 smooth: 1,
-                effects: false
-            })
+                effects: false,
+            });
+            cleanup = () => smoother.kill();
+        });
 
-            return () => smoother.kill()
-        })
-
-        return () => mm.revert()
-    })
+        return () => {
+            cancelled = true;
+            cleanup?.();
+        };
+    }, []);
 
     return (
         <div id='smooth-wrapper'>

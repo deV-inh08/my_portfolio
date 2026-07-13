@@ -5,19 +5,14 @@ import Matter from 'matter-js';
 const imageUrls = [
     'https://skillicons.dev/icons?i=react',
     'https://skillicons.dev/icons?i=typescript',
-    'https://skillicons.dev/icons?i=html',
-    'https://skillicons.dev/icons?i=sass',
-    'https://skillicons.dev/icons?i=css',
     'https://skillicons.dev/icons?i=tailwind',
     'https://skillicons.dev/icons?i=postgres',
     'https://skillicons.dev/icons?i=nest',
     'https://skillicons.dev/icons?i=next',
     'https://skillicons.dev/icons?i=mongodb',
     'https://skillicons.dev/icons?i=aws',
-    'https://skillicons.dev/icons?i=gcp',
-    'https://skillicons.dev/icons?i=js',
-    'https://skillicons.dev/icons?i=node',
-    'https://skillicons.dev/icons?i=jest',
+    'https://skillicons.dev/icons?i=dotnet',
+    'https://skillicons.dev/icons?i=azure'
 ];
 
 const BallCanvas = () => {
@@ -45,7 +40,7 @@ const BallCanvas = () => {
                 height,
                 wireframes: false,
                 background: 'transparent',
-                pixelRatio: window.devicePixelRatio, // Cho hiển thị sắc nét
+                pixelRatio: Math.min(window.devicePixelRatio || 1, 2), // Giới hạn 2x để tránh tốn GPU trên màn hình retina
             },
         });
 

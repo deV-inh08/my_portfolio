@@ -1,5 +1,6 @@
 'use client'
 import React, { useEffect, useState } from 'react'
+import Image from 'next/image'
 import Marquee from 'react-fast-marquee'
 import dynamic from 'next/dynamic'
 
@@ -24,20 +25,20 @@ export const MyStack = () => {
                 <div className='w-full flex justify-center'>
                     <h2 className='max-w-2xl text-center text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold pt-1 md:pt-2 pb-2 xl:pb-4'>
                         <strong className='text-yellow-400'>My Stack</strong>
-                        <span className='block'>Built for What You Need</span>
+                        <span className='block mt-2'>Built for What You Need</span>
                     </h2>
                 </div>
                 <div className='w-full relative overflow-hidden rounded-2xl border-3 border-yellow-500 shadow-[0_0_15px_2px_rgba(234,179,8,0.45),0_0_40px_8px_rgba(234,179,8,0.2)] md:h-[500px] '>
                     <div className='md:hidden grid gap-10  grid-cols-3 items-center justify-items-center py-10 '>
-                        <img src="https://skillicons.dev/icons?i=next" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
-                        <img src="https://skillicons.dev/icons?i=typescript" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
-                        <img src="https://skillicons.dev/icons?i=react" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
-                        <img src="https://skillicons.dev/icons?i=js" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
-                        <img src="https://skillicons.dev/icons?i=html" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
-                        <img src="https://skillicons.dev/icons?i=scss" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
-                        <img src="https://skillicons.dev/icons?i=mongodb" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
-                        <img src="https://skillicons.dev/icons?i=postgres" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
-                        <img src="https://skillicons.dev/icons?i=nest" alt="gcp" width={70} height={70} loading="lazy" decoding="async" className='md:hidden w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
+                        <Image src="https://skillicons.dev/icons?i=dotnet" alt="ball" width={70} height={70} className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
+                        <Image src="https://skillicons.dev/icons?i=next" alt="ball" width={70} height={70} className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
+                        <Image src="https://skillicons.dev/icons?i=nest" alt="ball" width={70} height={70} className='md:hidden w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
+                        <Image src="https://skillicons.dev/icons?i=react" alt="ball" width={70} height={70} className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
+                        <Image src="https://skillicons.dev/icons?i=azure" alt="ball" width={70} height={70} className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
+                        <Image src="https://skillicons.dev/icons?i=aws" alt="ball" width={70} height={70} className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
+                        <Image src="https://skillicons.dev/icons?i=typescript" alt="ball" width={70} height={70} className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
+                        <Image src="https://skillicons.dev/icons?i=mongodb" alt="ball" width={70} height={70} className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
+                        <Image src="https://skillicons.dev/icons?i=postgres" alt="ball" width={70} height={70} className='w-[70px] h-[70px] rounded-[9999px] border-[#393a3d] bg-[#0d0e1e66] p-4 shadow-[0_0_10px_0_#d4d4d4,0_0_10px_0_#3c3c3c] animate-bounce' />
                     </div>
                     {isDesktop && <BouncingBallCanvas />}
                 </div>
@@ -77,23 +78,23 @@ export const MyStack = () => {
                         <p>Tailwind</p>
                     </div>
                     <div className='flex items-center gap-2 py-1 px-6 border border-gray-400/40 rounded-full'>
-                        <img src="https://skillicons.dev/icons?i=nest" alt="nest" width={28} height={28} loading="lazy" decoding="async" className='w-7 h-7' />
+                        <Image src="https://skillicons.dev/icons?i=nest" alt="nest" width={28} height={28} className='w-7 h-7' />
                         <p>Nest</p>
                     </div>
                     <div className='flex items-center gap-2 py-1 px-6 border border-gray-400/40 rounded-full'>
-                        <img src="https://skillicons.dev/icons?i=postman" alt="postman " width={28} height={28} loading="lazy" decoding="async" className='w-7 h-7' />
+                        <Image src="https://skillicons.dev/icons?i=postman" alt="postman " width={28} height={28} className='w-7 h-7' />
                         <p>Postman</p>
                     </div>
                     <div className='flex items-center gap-2 py-1 px-6 border border-gray-400/40 rounded-full'>
-                        <img src="https://skillicons.dev/icons?i=gcp" alt="gcp " width={28} height={28} loading="lazy" decoding="async" className='w-7 h-7' />
+                        <Image src="https://skillicons.dev/icons?i=gcp" alt="gcp " width={28} height={28} className='w-7 h-7' />
                         <p>GCP</p>
                     </div>
                     <div className='flex items-center gap-2 py-1 px-6 border border-gray-400/40 rounded-full'>
-                        <img src="https://skillicons.dev/icons?i=aws" alt="aws" width={28} height={28} loading="lazy" decoding="async" className='w-7 h-7' />
+                        <Image src="https://skillicons.dev/icons?i=aws" alt="aws" width={28} height={28} className='w-7 h-7' />
                         <p>AWS</p>
                     </div>
                     <div className='flex items-center gap-2 py-1 px-6 border border-gray-400/40 rounded-full'>
-                        <img src="https://skillicons.dev/icons?i=jest" alt="jest" width={28} height={28} loading="lazy" decoding="async" className='w-7 h-7' />
+                        <Image src="https://skillicons.dev/icons?i=jest" alt="jest" width={28} height={28} className='w-7 h-7' />
                         <p>Jest</p>
                     </div>
                     <div className='w-5'></div>

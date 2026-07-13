@@ -110,14 +110,14 @@ const GradientHero = () => {
                 <div className="flex justify-center">
                     <Terminal>
                         <TypingAnimation >&gt; npm i @TDV --save-dev</TypingAnimation>
-                        <AnimatedSpan delay={1500} className="text-green-500">✨ I&apos;m TDV – a Full-stack Software Engineer 💻  </AnimatedSpan>
-                        <AnimatedSpan delay={2000} className="text-green-500">🚀 I build scalable web apps with React & Next & Node. </AnimatedSpan>
-                        <AnimatedSpan delay={2500} className="text-green-500">🛠 I transform real-world problems into clean, scalable code. </AnimatedSpan>
-                        <AnimatedSpan delay={3000} className="text-blue-500">
+                        <AnimatedSpan className="text-green-500">✨ I&apos;m TDV – a Full-stack Software Engineer 💻  </AnimatedSpan>
+                        <AnimatedSpan className="text-green-500">🚀 I build scalable web apps with React & Next & Node. </AnimatedSpan>
+                        <AnimatedSpan className="text-green-500">🛠 I transform real-world problems into clean, scalable code. </AnimatedSpan>
+                        <AnimatedSpan className="text-blue-500">
                             <span>ℹ Updated 1 file:</span>
                             <span className="pl-2">- lib/utils.ts</span>
                         </AnimatedSpan>
-                        <TypingAnimation delay={3500} className="text-muted-foreground">
+                        <TypingAnimation delay={1500} className="text-muted-foreground">
                             Success! Project initialization completed.
                         </TypingAnimation>
                     </Terminal>

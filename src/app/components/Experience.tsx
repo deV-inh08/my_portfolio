@@ -3,21 +3,14 @@ import React from 'react'
 const Experience = () => {
     const experiences = [
         {
-            period: '2024 — Present',
-            company: 'ACME Corp',
-            role: 'Software Engineer',
-            focus: 'React · Next.js · Node.js',
+            period: 'SEP 2025 — DEC 2025',
+            company: 'AthenaFS',
+            role: 'Intern Software Engineer',
+            focus: 'React.js · Next.js · Node.js',
             description:
-                'Led new features for customer-facing platforms with a focus on performance, accessibility, and clean architecture. Partnered with product and design to ship polished experiences on a weekly cadence.',
+                'Enhanced a 200+ user CRM system by building reusable React.js UI modules, integrating AWS S3 for direct cloud uploads, and setting up RabbitMQ messaging.',
         },
-        {
-            period: '2022 — 2024',
-            company: 'XYZ Labs',
-            role: 'Full-stack Intern',
-            focus: 'API design · automation · dev tooling',
-            description:
-                'Built internal tools and APIs that improved developer productivity. Helped standardize deployment pipelines and introduced reusable components for shared applications.',
-        },
+
     ]
 
     return (
@@ -28,7 +21,7 @@ const Experience = () => {
                         Experience
                     </span>
                     <h2 className="mt-5 text-3xl md:text-4xl font-bold tracking-tight">
-                        Career highlights shaped by impact, speed, and thoughtful engineering.
+                        Mapping my career path.
                     </h2>
                 </div>
 
