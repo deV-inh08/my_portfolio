@@ -5,7 +5,7 @@ import { CardBody, CardContainer, CardItem } from '@/app/components/3d-card'
 const MyProject = () => {
     const objectData = [
         {
-            tags: ['React', 'Node', 'Mongo'],
+            tags: ['React', 'Node', 'AWS', 'Mongo'],
             title: 'Ecommerce',
             description: 'Build an eCommerce system using React, TypeScript, and Node.js.',
 
@@ -42,7 +42,7 @@ const MyProject = () => {
                     </h2>
                 </div>
 
-                <div className="grid grid-cols-1 gap-y-2 md:grid-cols-3 md:gap-6">
+                <div className="grid grid-cols-1 gap-y-6 md:grid-cols-3 md:gap-6">
                     {objectData.map((item, index) => (
                         <CardContainer key={index} className="inter-var w-full h-full" containerClassName="h-full py-0">
                             <CardBody className="relative group/card flex h-full w-full flex-col rounded-xl border border-zinc-800 bg-zinc-950 p-6 hover:shadow-2xl hover:shadow-yellow-500/[0.06]">

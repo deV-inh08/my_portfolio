@@ -6,7 +6,7 @@ const Experience = () => {
             period: 'SEP 2025 — DEC 2025',
             company: 'AthenaFS',
             role: 'Intern Software Engineer',
-            focus: 'React.js · Next.js · Node.js',
+            focus: 'React.js  · Node.js ·  AWS · RabbiMQ ',
             description:
                 'Enhanced a 200+ user CRM system by building reusable React.js UI modules, integrating AWS S3 for direct cloud uploads, and setting up RabbitMQ messaging.',
         },

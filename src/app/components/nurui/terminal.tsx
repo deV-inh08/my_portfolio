@@ -1,32 +1,29 @@
 "use client";
 import { cn } from "@/app/lib/utils";
-import { motion, MotionProps } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
-interface AnimatedSpanProps extends MotionProps {
+interface AnimatedSpanProps extends React.HTMLAttributes<HTMLDivElement> {
   children: React.ReactNode;
-  delay?: number;
   className?: string;
 }
 
 export const AnimatedSpan = ({
   children,
-  delay = 0,
   className,
   ...props
 }: AnimatedSpanProps) => (
-  <motion.div
-    initial={{ opacity: 0, y: -5 }}
-    animate={{ opacity: 1, y: 0 }}
-    transition={{ duration: 0.9, delay: 0.5 }}
-    className={cn("grid text-sm font-normal tracking-tight", className)}
+  <div
+    className={cn(
+      "grid text-sm font-normal tracking-tight animate-terminal-fade-in",
+      className,
+    )}
     {...props}
   >
     {children}
-  </motion.div>
+  </div>
 );
 
-interface TypingAnimationProps extends MotionProps {
+interface TypingAnimationProps extends React.HTMLAttributes<HTMLElement> {
   children: string;
   className?: string;
   duration?: number;
@@ -45,10 +42,6 @@ export const TypingAnimation = ({
   if (typeof children !== "string") {
     throw new Error("TypingAnimation: children must be a string. Received:");
   }
-
-  const MotionComponent = motion.create(Component, {
-    forwardMotionProps: true,
-  });
 
   const [displayedText, setDisplayedText] = useState<string>("");
   const [started, setStarted] = useState(false);
@@ -80,13 +73,13 @@ export const TypingAnimation = ({
   }, [children, duration, started]);
 
   return (
-    <MotionComponent
+    <Component
       ref={elementRef}
       className={cn("text-sm font-normal tracking-tight", className)}
       {...props}
     >
       {displayedText}
-    </MotionComponent>
+    </Component>
   );
 };
 

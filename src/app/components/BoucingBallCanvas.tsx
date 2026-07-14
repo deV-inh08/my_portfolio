@@ -12,7 +12,8 @@ const imageUrls = [
     'https://skillicons.dev/icons?i=mongodb',
     'https://skillicons.dev/icons?i=aws',
     'https://skillicons.dev/icons?i=dotnet',
-    'https://skillicons.dev/icons?i=azure'
+    'https://skillicons.dev/icons?i=azure',
+    'https://skillicons.dev/icons?i=js'
 ];
 
 const BallCanvas = () => {

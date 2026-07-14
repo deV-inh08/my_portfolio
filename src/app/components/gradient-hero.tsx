@@ -107,7 +107,7 @@ const GradientHero = () => {
                         </a>
                     </div>
                 </div>
-                <div className="flex justify-center">
+                <div className="hidden lg:flex justify-center">
                     <Terminal>
                         <TypingAnimation >&gt; npm i @TDV --save-dev</TypingAnimation>
                         <AnimatedSpan className="text-green-500">✨ I&apos;m TDV – a Full-stack Software Engineer 💻  </AnimatedSpan>
