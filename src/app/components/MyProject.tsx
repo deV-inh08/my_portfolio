@@ -6,7 +6,7 @@ const MyProject = () => {
     const objectData = [
         {
             tags: ['React', 'Node', 'AWS', 'PostgreSQL'],
-            title: 'Ecommerce',
+            title: 'Exclusive Ecommerce ',
             description: 'Build an eCommerce system using React, TypeScript, and Node.js. Deployed the application infrastructure to AWS ',
 
             github: 'https://github.com/deV-inh08/Ecommerce_CC',
