@@ -52,7 +52,7 @@ const GradientHero = () => {
                     </p>
                     <div className="flex flex-wrap gap-4 pt-4">
                         <FutureButtonDemo />
-                        <a href="CV_TranDuongVinh_Software_Engineer.pdf" download='CV_TranDuongVinh_Software_Engineer'>
+                        <a href="/CV_TranDuongVinh_SoftwareEngineer.pdf" download='CV_TranDuongVinh_SoftwareEngineer'>
                             <Button
                                 variant="outline"
                                 className="border-yellow-500/50 text-white hover:text-yellow-300 hover:border-yellow-400 bg-transparent py-3"
