@@ -5,7 +5,7 @@ import { CardBody, CardContainer, CardItem } from '@/app/components/3d-card'
 const MyProject = () => {
     const objectData = [
         {
-            tags: ['React', 'Node', 'AWS', 'Mongo'],
+            tags: ['React', 'Node', 'AWS', 'PostgreSQL'],
             title: 'Ecommerce',
             description: 'Build an eCommerce system using React, TypeScript, and Node.js.',
 
