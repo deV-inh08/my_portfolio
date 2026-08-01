@@ -10,7 +10,6 @@ const Experience = () => {
             description:
                 'Enhanced a 200+ user CRM system by building reusable React.js UI modules, integrating AWS S3 for direct cloud uploads, and setting up RabbitMQ messaging.',
         },
-
     ]
 
     return (

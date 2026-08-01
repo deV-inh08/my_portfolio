@@ -17,7 +17,7 @@ const MyProject = () => {
             title: 'Manage Restaurant',
             description: 'Develop a restaurant management system with ordering and reservation features using .NET and Next.js .',
 
-            github: 'https://github.com/deV-inh08/Restaurant-client',
+            github: 'https://github.com/deV-inh08/Fullstack-RestaurantQR',
             image: '/og/restaurant.png'
         },
         {

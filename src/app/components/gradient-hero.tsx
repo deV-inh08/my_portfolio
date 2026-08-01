@@ -1,14 +1,10 @@
 'use client'
-import React, { useRef } from "react";
+import React from "react";
 import FutureButtonDemo, { Button } from "@/app/components/nurui/button";
 import { Github, Linkedin, Mail, MoveDown } from "lucide-react";
 import { Terminal, TypingAnimation, AnimatedSpan } from "@/app/components/nurui/terminal";
 
-
-
 const GradientHero = () => {
-
-
     return (
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden p-6 bg-black text-white">
             <div className="absolute inset-0 z-0">
@@ -18,7 +14,7 @@ const GradientHero = () => {
 
                 {/* Tech grid overlay */}
                 <div className="absolute inset-0 opacity-5">
-                    <div className="w-full h-full" style={{
+                    <div className="w-full" style={{
                         backgroundImage: `repeating-linear-gradient(
                             0deg,
                             transparent,
@@ -56,7 +52,7 @@ const GradientHero = () => {
                     </p>
                     <div className="flex flex-wrap gap-4 pt-4">
                         <FutureButtonDemo />
-                        <a href="resume.pdf" download='CV_TranDuongVinh_Software_Engineer'>
+                        <a href="CV_TranDuongVinh_Software_Engineer.pdf" download='CV_TranDuongVinh_Software_Engineer'>
                             <Button
                                 variant="outline"
                                 className="border-yellow-500/50 text-white hover:text-yellow-300 hover:border-yellow-400 bg-transparent py-3"
@@ -117,7 +113,7 @@ const GradientHero = () => {
                             <span>ℹ Updated 1 file:</span>
                             <span className="pl-2">- lib/utils.ts</span>
                         </AnimatedSpan>
-                        <TypingAnimation delay={1500} className="text-muted-foreground">
+                        <TypingAnimation delay={1200} duration={50} className="text-muted-foreground">
                             Success! Project initialization completed.
                         </TypingAnimation>
                     </Terminal>

@@ -20,7 +20,7 @@ const SmoothScrollProvider = ({ children }: { children: React.ReactNode }) => {
             const smoother = ScrollSmoother.create({
                 wrapper: '#smooth-wrapper',
                 content: '#smooth-content',
-                smooth: 1,
+                smooth: 0.6,
                 effects: false,
             });
             cleanup = () => smoother.kill();

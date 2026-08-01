@@ -77,15 +77,6 @@ export const MyStack = () => {
                         <p>Tailwind</p>
                     </div>
                     <div className='flex items-center gap-2 py-1 px-6 border border-gray-400/40 rounded-full'>
-                        <img loading="lazy" decoding="async" src="https://skillicons.dev/icons?i=nest" alt="nest" width={28} height={28} className='w-7 h-7' />
-                        <p>Nest</p>
-                    </div>
-                    <div className='flex items-center gap-2 py-1 px-6 border border-gray-400/40 rounded-full'>
-                        <img loading="lazy" decoding="async" src="https://skillicons.dev/icons?i=postman" alt="postman " width={28} height={28} className='w-7 h-7' />
-                        <p>Postman</p>
-                    </div>
-
-                    <div className='flex items-center gap-2 py-1 px-6 border border-gray-400/40 rounded-full'>
                         <img loading="lazy" decoding="async" src="https://skillicons.dev/icons?i=aws" alt="aws" width={28} height={28} className='w-7 h-7' />
                         <p>AWS</p>
                     </div>

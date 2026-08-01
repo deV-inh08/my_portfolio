@@ -34,8 +34,8 @@ interface TypingAnimationProps extends React.HTMLAttributes<HTMLElement> {
 export const TypingAnimation = ({
   children,
   className,
-  duration = 0.7,
-  delay = 0.2,
+  duration = 1,
+  delay = 1,
   as: Component = "span",
   ...props
 }: TypingAnimationProps) => {
