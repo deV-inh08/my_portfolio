@@ -7,7 +7,7 @@ const MyProject = () => {
         {
             tags: ['React', 'Node', 'AWS', 'PostgreSQL'],
             title: 'Ecommerce',
-            description: 'Build an eCommerce system using React, TypeScript, and Node.js.',
+            description: 'Build an eCommerce system using React, TypeScript, and Node.js. Deployed the application infrastructure to AWS ',
 
             github: 'https://github.com/deV-inh08/Ecommerce_CC',
             image: '/og/ecommerce.png'
