@@ -3,7 +3,7 @@ import React from 'react'
 const Experience = () => {
     const experiences = [
         {
-            period: 'SEP 2025 — DEC 2025',
+            period: 'SEP 2025 — MAY 2026',
             company: 'AthenaFS',
             role: 'Intern Software Engineer',
             focus: 'React.js  · Node.js ·  AWS · RabbiMQ ',
